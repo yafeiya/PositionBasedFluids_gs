@@ -1,0 +1,4 @@
+.cursorindexingignore
+/build
+imgui.ini
+/resource
